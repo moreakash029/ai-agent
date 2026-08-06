@@ -1,0 +1,10 @@
+langchain-core
+langchain-text-splitters
+langchain-chroma
+langchain-huggingface
+langchain-ollama
+sentence-transformers
+pydantic
+pdfplumber
+fpdf2
+markdown

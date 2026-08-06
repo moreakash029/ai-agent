@@ -1,0 +1,17 @@
+# Virtual Environment
+venv/
+
+# Environment Variables
+.env
+
+# Vector Databases
+chroma_db/
+chroma_db_sebi/
+chroma_db_report/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Output Files
+Compliance_Report.pdf
